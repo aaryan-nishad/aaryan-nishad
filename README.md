@@ -1,6 +1,6 @@
 Hey there! 👋 I'm Aaryan Nishad
 
-💻 Full Stack Developer focused on building modern, responsive and user-friendly web applications.
+💻 Full Stack Developer focused on building modern, responsive and user-friendly web applications & apps.
 
 🎓 Currently pursuing MCA and continuously improving my skills in software development and computer science.
 
